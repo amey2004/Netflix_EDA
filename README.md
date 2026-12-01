@@ -103,6 +103,7 @@ The following analysis was performed:
 
 ![Genre Analysis](images/05_genre_analysis.png)
 
+
 ## 💡 Key Insights
 
 - Movies make up a larger portion of the Netflix content library than TV Shows.
